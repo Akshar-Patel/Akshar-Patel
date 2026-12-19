@@ -8,7 +8,7 @@ I've spent 10+ years building mobile apps, cloud backends and, lately, AI-powere
 - 🤖 **AI evaluation and training data:** I build and review agent-evaluation tasks, multimodal-grounding tasks, safety (red-teaming) data and fine-tuning data for frontier AI models.
 - 🛠️ **Product engineering:** I take AI-powered products from idea to launch: Flutter apps, serverless backends on Cloudflare Workers and Supabase, and privacy-first design, including a HIPAA-compliant healthcare platform with zero-knowledge encryption.
 - 📱 **Flutter at Somnio Software:** senior developer and team lead on 20+ production apps for international clients, with 100% unit-test coverage.
-- 🎓 **Udacity:** mentor and project reviewer. I've reviewed 800+ projects across AI, Java, C++, Python and DevOps Nanodegrees, grading each one against a detailed rubric of criteria with written feedback.
+- 🎓 **Udacity:** mentor and project reviewer. I've reviewed 800+ projects across AI, Java, C++, Python and DevOps Nanodegrees, grading each against a rubric of specific criteria and writing actionable feedback.
 
 ### Tech I use
 - **AI data:** agent evaluation · RL task design · rubric design · trajectory analysis · red-teaming · vision-language grounding · SFT and RLHF data
