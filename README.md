@@ -1,23 +1,24 @@
-# Hi, I'm Akshar Patel 👋
+# Hi, I'm Akshar 👋
 
-- 6+ Years of Flutter Development Experience.
-- Developed 20+ Mobile Apps using Flutter Framework.
-- Worked as Team Lead to build the apps from scratch.
-- 10+ Years of Overall Software Development Experience.
-- Reviewed 500+ Projects as Project Reviewer from Java, C++, Python, and DevOps for Udacity.
-- Completed 30+ Projects including Apps, Backend APIs and Cloud Infrastructure.
-- Decreased Cloud cost for a startup by 70% using custom python scripts deployed in the compute engine.
+**AI Expert [Contract] at Mercor · Senior Product Engineer (Flutter, AI, Cloud)**
 
-## About Me
+I've spent 10+ years building mobile apps, cloud backends and, lately, AI-powered products. Today I split my time between making AI models better and shipping products that use them.
 
-- 💼 I'm currently working as Senior Flutter Developer at [Somnio Software](https://somniosoftware.com)
-- 🌱 I'm currently learning FlutterFlow
-- 💬 Ask me about [Flutter](https://flutter.dev/)
-- 📫 How to reach me: hello@aksharpatel.in, [linkedin.com/in/akshar-patel-in](https://linkedin.com/in/akshar-patel-in)
-- 😄 Pronouns: He/Him
+### What I'm doing now
+- 🤖 **AI evaluation and training data:** I build and review agent-evaluation tasks, multimodal-grounding tasks, safety (red-teaming) data and fine-tuning data for frontier AI models.
+- 🛠️ **Product engineering:** I take AI-powered products from idea to launch: Flutter apps, serverless backends on Cloudflare Workers and Supabase, and privacy-first design, including a HIPAA-compliant healthcare platform with zero-knowledge encryption.
+- 📱 **Flutter at Somnio Software:** senior developer and team lead on 20+ production apps for international clients, with 100% unit-test coverage.
+- 🎓 **Udacity:** mentor and project reviewer. I've reviewed 800+ projects across AI, Java, C++, Python and DevOps Nanodegrees, grading each one against a detailed rubric of criteria with written feedback.
 
-### Technical Skills
+### Tech I use
+- **AI data:** agent evaluation · RL task design · rubric design · trajectory analysis · red-teaming · vision-language grounding · SFT and RLHF data
+- **Mobile:** Flutter · Dart · BLoC · Android (Kotlin, Java)
+- **Backend and cloud:** TypeScript · Python · Supabase · Firebase · Cloudflare Workers · PostgreSQL · Google Cloud · AWS
 
-- Proficient in: Flutter, Dart, Firebase, Bloc
-- Comfortable with: Git, Typescript, NodeJs, Google Cloud
-- Has worked with: AWS, Python, Bash, Hadoop, Spark
+### About the repos here
+Most of my professional code is private client work. The pinned repos are public work: contributions to the [Millicast Flutter SDK](https://github.com/Akshar-Patel/millicast-flutter-sdk), [OJAS AutoFill](https://github.com/Akshar-Patel/ojas-autofill) (7,000+ organic downloads), Android apps and parallel-computing projects. Shipped apps I've worked on include [CraftedPour](https://craftedpour.com/) and [ShipMoney](https://apps.apple.com/app/id1442139655).
+
+### Get in touch
+🌐 [aksharpatel.in](https://aksharpatel.in) · 💼 [LinkedIn](https://linkedin.com/in/akshar-patel-in) · 📫 hello@aksharpatel.in
+
+Open to AI expert work, senior product engineering roles and consulting.
