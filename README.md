@@ -2,6 +2,8 @@
 
 **AI Expert [Contract] at Mercor · Senior Product Engineer (Flutter, AI, Cloud)**
 
+🌐 **See my work and experience: [aksharpatel.in](https://aksharpatel.in)**
+
 I've spent 10+ years building mobile apps, cloud backends and, lately, AI-powered products. Today I split my time between making AI models better and shipping products that use them.
 
 ### What I'm doing now
